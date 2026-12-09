@@ -2,24 +2,29 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kharcha</title>
-<meta name="theme-color" content="#F4F5F7">
+<meta name="theme-color" content="#0F766E">
 <meta name="apple-mobile-web-app-title" content="Kharcha">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:Poppins,system-ui,sans-serif;background:#F4F5F7;text-align:center}
-img{width:120px;height:120px;border-radius:28px;box-shadow:0 12px 30px rgba(15,118,110,.3);display:block;margin:0 auto 36px}
-a{display:inline-block;background:#0F766E;color:#fff;text-decoration:none;font-weight:600;font-size:18px;padding:16px 48px;border-radius:16px;box-shadow:0 8px 20px rgba(15,118,110,.3)}
-a:active{transform:scale(.97)}
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{font-family:Poppins,system-ui,sans-serif;color:#fff;background:radial-gradient(120% 80% at 50% 0%,#1FB5A3 0%,#0F766E 45%,#063F3B 100%) fixed;display:flex;flex-direction:column;align-items:center;padding:0 28px;overflow:hidden}
+.glow{position:absolute;width:300px;height:300px;border-radius:50%;background:rgba(255,255,255,.12);filter:blur(45px);top:18vh;left:50%;transform:translateX(-50%)}
+.mid{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative}
+img{width:120px;height:120px;border-radius:30px;box-shadow:0 18px 40px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.2)}
+h1{font-size:34px;margin:24px 0 2px;letter-spacing:.5px}p{margin:0;opacity:.75;font-size:14px}
+.btn{display:block;width:100%;max-width:420px;background:#fff;color:#0F766E;font-weight:600;font-size:18px;padding:18px;border-radius:18px;text-align:center;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.25);transition:transform .1s}
+.btn:active{transform:scale(.97)}
+.s{font-size:12px;opacity:.6;margin:14px 0 calc(28px + env(safe-area-inset-bottom))}
 </style>
 </head>
 <body>
-<div>
-<img src="apple-touch-icon.png" alt="Kharcha">
-<a href="https://script.google.com/macros/s/AKfycbxf7q3K1DhDzkiiWfffi1NowQz7Ml3h4ab0ihPk-JGh6tWLo7w_qojWoSWMH3YZvHed/exec">Open Kharcha</a>
-</div>
+<div class="glow"></div>
+<div class="mid"><img src="apple-touch-icon.png" alt="Kharcha"><h1>Kharcha</h1><p>Your money, at a glance</p></div>
+<a class="btn" href="https://script.google.com/macros/s/AKfycbxf7q3K1DhDzkiiWfffi1NowQz7Ml3h4ab0ihPk-JGh6tWLo7w_qojWoSWMH3YZvHed/exec">Open Kharcha &rarr;</a>
+<div class="s">Secured with your Google account</div>
 </body>
 </html>
