@@ -6,7 +6,7 @@
 <title>Kharcha</title>
 <script>
 // Home-screen icon opens a fresh Safari tab: after the first visit, go straight into the app (?stay shows this page).
-var A='https://script.google.com/macros/s/AKfycbxf7q3K1DhDzkiiWfffi1NowQz7Ml3h4ab0ihPk-JGh6tWLo7w_qojWoSWMH3YZvHed/exec',q=location.search,ls=window.localStorage,ss=window.sessionStorage;try{if(q.indexOf('stay')<0&&(q.indexOf('go')>=0||(ls.getItem('k_seen')&&!ss.getItem('k_tab')))){location.replace(A);}ss.setItem('k_tab','1');ls.setItem('k_seen','1');}catch(e){}
+var A='https://script.google.com/macros/s/AKfycbxf7q3K1DhDzkiiWfffi1NowQz7Ml3h4ab0ihPk-JGh6tWLo7w_qojWoSWMH3YZvHed/exec',q=location.search,ls=window.localStorage,ss=window.sessionStorage;try{if(q.indexOf('stay')<0&&(q.indexOf('go')>=0||(ls.getItem('k_seen')&&!ss.getItem('k_tab')))){location.replace(A);}if(q.indexOf('stay')>=0)history.replaceState(null,'','./');ss.setItem('k_tab','1');ls.setItem('k_seen','1');}catch(e){}
 </script>
 <meta name="theme-color" content="#0F766E">
 <meta name="apple-mobile-web-app-title" content="Kharcha">
