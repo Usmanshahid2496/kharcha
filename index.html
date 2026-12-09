@@ -5,12 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kharcha</title>
 <script>
-// Opened from the home-screen icon (web-app mode, or the saved ?go=1 address): go straight into the app.
-if(location.search.indexOf('go')>=0||navigator.standalone||(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)){location.replace('https://script.google.com/macros/s/AKfycbxf7q3K1DhDzkiiWfffi1NowQz7Ml3h4ab0ihPk-JGh6tWLo7w_qojWoSWMH3YZvHed/exec');}
+// Home-screen icon opens a fresh Safari tab: after the first visit, go straight into the app (?stay shows this page).
+var A='https://script.google.com/macros/s/AKfycbxf7q3K1DhDzkiiWfffi1NowQz7Ml3h4ab0ihPk-JGh6tWLo7w_qojWoSWMH3YZvHed/exec',q=location.search,ls=window.localStorage,ss=window.sessionStorage;try{if(q.indexOf('stay')<0&&(q.indexOf('go')>=0||(ls.getItem('k_seen')&&!ss.getItem('k_tab')))){location.replace(A);}ss.setItem('k_tab','1');ls.setItem('k_seen','1');}catch(e){}
 </script>
 <meta name="theme-color" content="#0F766E">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Kharcha">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -27,7 +25,7 @@ b{color:#14161A}a{color:#0F766E;font-size:13px}
 <div>
 <img id="ic" src="apple-touch-icon.png" alt="Kharcha icon">
 <h1>Kharcha</h1>
-<p>To put Kharcha on your home screen:<br><b>iPhone:</b> tap Safari’s <b>Share</b> button → <b>Add to Home Screen</b> → <b>Add</b>.<br><b>Android:</b> Chrome <b>⋮</b> → <b>Add to Home screen</b>.</p>
+<p>To put Kharcha on your home screen:<br><b>iPhone:</b> tap Safari’s <b>Share</b> button → <b>Add to Home Screen</b> → turn <b>Open as Web App</b> OFF → <b>Add</b>.<br><b>Android:</b> Chrome <b>⋮</b> → <b>Add to Home screen</b>.</p>
 <p><a href="https://script.google.com/macros/s/AKfycbxf7q3K1DhDzkiiWfffi1NowQz7Ml3h4ab0ihPk-JGh6tWLo7w_qojWoSWMH3YZvHed/exec">Or open Kharcha in the browser</a></p>
 </div>
 </body>
